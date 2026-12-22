@@ -1,0 +1,1 @@
+The simulation files are intended to run in parallel rather than sequentially to speed up the process. In order to run any of these files, you'll need to download itsa, itsamatch, synth, rcm programs from SSC.
